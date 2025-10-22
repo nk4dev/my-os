@@ -1,0 +1,13 @@
+{
+  "name": "nknighta_os",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "cargo build",
+    "build:img": "cargo bootimage"
+  },
+  "keywords": [],
+  "author": "nk4dev <nknighta@varius.technology>",
+  "license": "MIT"
+}
